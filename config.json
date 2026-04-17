@@ -1,0 +1,16 @@
+{
+  "id": "test_paintings_feedback",
+  "name": "Test Paintings Feedback",
+  "google_apps_script_endpoint": "https://script.google.com/macros/s/AKfycbz9GfP2iEkUsmGpPKE7ujKjB45rvezRcb-tofJzmjocdXAA1k1ZRxw3GQ7g4Jb4LJVE/exec",
+  "branding": {
+    "primary_color": "#000000",
+    "logo": ""
+  },
+  "pieces": [
+    {
+      "id": "paintings",
+      "name": "Paintings",
+      "versions": []
+    }
+  ]
+}
